@@ -72,7 +72,7 @@ python3 linux_task_manager.py
 
 ## Requirements
 
-- Linux operating system
+- Linux or Windows (must have psutil library)
 - Python 3
 - psutil library
 - Terminal with curses support
