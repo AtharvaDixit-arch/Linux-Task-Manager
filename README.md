@@ -77,10 +77,6 @@ python3 linux_task_manager.py
 - psutil library
 - Terminal with curses support
 
-## Author
-
-Atharva Dixit
-
 ## License
 
 This project is available under the MIT License.
